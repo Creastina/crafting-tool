@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	github.com/DerKnerd/gorp/v4 v4.0.0
 	github.com/gorilla/mux v1.8.1
-	github.com/jackc/pgx/v5 v5.13.0
+	github.com/jackc/pgx/v5 v5.14.0
 	github.com/joho/godotenv v1.5.1
 	github.com/zitadel/zitadel-go/v3 v3.30.1
 	go-simpler.org/env v0.12.0
@@ -28,6 +28,7 @@ require (
 	github.com/muhlemmer/gu v0.3.1 // indirect
 	github.com/muhlemmer/httpforwarded v0.1.0 // indirect
 	github.com/poy/onpar v1.1.2 // indirect
+	github.com/rogpeppe/go-internal v1.16.0 // indirect
 	github.com/rs/cors v1.11.1 // indirect
 	github.com/zitadel/oidc/v3 v3.55.1 // indirect
 	github.com/zitadel/schema v1.3.2 // indirect
